@@ -89,3 +89,7 @@ Positions are `[column, row]` on the map, counting from 0 at the top left. Put t
 tells you when you haven't.
 
 `window.__voyage` exposes the game state and Grid Engine for automated tests.
+
+## Stay in the loop
+
+New games and updates to this kit go out by email. [Sign up here](https://arieldahan.com/newsletter.html) and tick Learning games, or all of it.
